@@ -1,0 +1,20 @@
+StartChar: asciitilde
+Encoding: 126 126 95
+Width: 660
+Flags: HW
+HStem: 256 78<392.722 489.837> 376 78<178.277 277.278>
+LayerCount: 2
+Fore
+SplineSet
+64 256 m 1
+ 64 256 71 454 218 454 c 3
+ 366 454 354 334 452 334 c 3
+ 516 334 517 454 517 454 c 1
+ 597 454 l 1
+ 597 454 596 256 452 256 c 3
+ 304 256 316 376 218 376 c 3
+ 151 376 144 256 144 256 c 1
+ 64 256 l 1
+EndSplineSet
+Validated: 1
+EndChar

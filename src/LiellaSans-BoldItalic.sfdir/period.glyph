@@ -1,0 +1,16 @@
+StartChar: period
+Encoding: 46 46 65
+Width: 303
+Flags: HW
+HStem: 0 153<68 213>
+VStem: 68 145<0 153>
+LayerCount: 2
+Fore
+SplineSet
+68 0 m 1
+ 68 153 l 5
+ 213 153 l 5
+ 213 0 l 1
+ 68 0 l 1
+EndSplineSet
+EndChar

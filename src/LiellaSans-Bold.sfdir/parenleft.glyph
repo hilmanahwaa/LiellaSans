@@ -1,0 +1,18 @@
+StartChar: parenleft
+Encoding: 40 40 71
+Width: 350
+Flags: HW
+HStem: 780 20G<210 280>
+VStem: 70 80<86.875 510.594>
+LayerCount: 2
+Fore
+SplineSet
+210 800 m 1
+ 315 800 l 5
+ 315 800 185 616 185 298 c 7
+ 185 -18 315 -200 315 -200 c 5
+ 210 -200 l 1
+ 210 -200 70 -18 70 298 c 3
+ 70 616 210 800 210 800 c 1
+EndSplineSet
+EndChar

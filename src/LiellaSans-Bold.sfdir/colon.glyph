@@ -1,0 +1,11 @@
+StartChar: colon
+Encoding: 58 58 63
+Width: 268
+Flags: HW
+HStem: 0 153<80 225> 455 153<80 225>
+VStem: 80 145<0 153 455 608>
+LayerCount: 2
+Fore
+Refer: 65 46 S 1 0 0 1 12 455 2
+Refer: 65 46 S 1 0 0 1 12 0 2
+EndChar

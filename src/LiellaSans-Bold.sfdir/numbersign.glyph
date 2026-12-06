@@ -1,0 +1,30 @@
+StartChar: numbersign
+Encoding: 35 35 88
+Width: 656
+Flags: HW
+HStem: 0 21G<82 149.333 340 407.333> 229 68<18 593> 489 68<18 593>
+LayerCount: 2
+Fore
+SplineSet
+18 297 m 1
+ 633 297 l 1
+ 633 199 l 1
+ 18 199 l 1
+ 18 297 l 1
+18 567 m 1
+ 633 567 l 1
+ 633 469 l 1
+ 18 469 l 1
+ 18 567 l 1
+574 780 m 1
+ 454 0 l 1
+ 340 0 l 1
+ 460 780 l 1
+ 574 780 l 1
+316 780 m 5
+ 196 0 l 1
+ 82 0 l 1
+ 202 780 l 5
+ 316 780 l 5
+EndSplineSet
+EndChar

@@ -1,0 +1,21 @@
+StartChar: colon
+Encoding: 58 58 63
+Width: 268
+Flags: HW
+HStem: 0 153<80 225> 455 153<80 225>
+VStem: 80 145<0 153 455 608>
+LayerCount: 2
+Fore
+SplineSet
+22 0 m 1
+ 44 153 l 5
+ 189 153 l 5
+ 167 0 l 1
+ 22 0 l 1
+86 455 m 1
+ 108 608 l 5
+ 253 608 l 5
+ 231 455 l 1
+ 86 455 l 1
+EndSplineSet
+EndChar

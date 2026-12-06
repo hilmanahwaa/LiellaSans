@@ -1,0 +1,21 @@
+StartChar: semicolon
+Encoding: 59 59 67
+Width: 290
+Flags: HW
+HStem: 455 153<82 227>
+VStem: 82 145<455 608> 96 125<24.7959 143>
+LayerCount: 2
+Fore
+SplineSet
+99 455 m 1
+ 121 608 l 5
+ 266 608 l 5
+ 244 455 l 1
+ 99 455 l 1
+-11 -140 m 1xa0
+ -11 -140 48 -3 69 143 c 0
+ 194 143 l 4
+ 178 26 58 -154 58 -154 c 5
+ -11 -140 l 1xa0
+EndSplineSet
+EndChar

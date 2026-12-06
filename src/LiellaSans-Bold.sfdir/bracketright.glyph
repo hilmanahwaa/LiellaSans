@@ -1,0 +1,20 @@
+StartChar: bracketright
+Encoding: 93 93 85
+Width: 395
+Flags: HW
+HStem: -160 57<40 149.2> 723 57<40 149.2>
+VStem: 196 80<-93 713>
+LayerCount: 2
+Fore
+SplineSet
+186 683 m 1
+ 40 693 l 1
+ 40 780 l 1
+ 316 780 l 1
+ 316 -160 l 1
+ 40 -160 l 1
+ 40 -73 l 5
+ 186 -63 l 5
+ 186 683 l 1
+EndSplineSet
+EndChar

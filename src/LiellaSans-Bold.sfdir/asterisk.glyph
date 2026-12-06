@@ -1,0 +1,29 @@
+StartChar: asterisk
+Encoding: 42 42 83
+Width: 536
+Flags: HW
+VStem: 213 70<360 513 628 780>
+LayerCount: 2
+Fore
+SplineSet
+442 707 m 1
+ 488 629 l 1
+ 353 550 l 1
+ 488 472 l 5
+ 442 393 l 5
+ 318 473 l 5
+ 323 320 l 1
+ 213 320 l 1
+ 218 473 l 5
+ 94 393 l 5
+ 48 472 l 5
+ 183 550 l 1
+ 48 629 l 1
+ 94 707 l 1
+ 218 628 l 1
+ 213 780 l 1
+ 323 780 l 1
+ 318 628 l 1
+ 442 707 l 1
+EndSplineSet
+EndChar

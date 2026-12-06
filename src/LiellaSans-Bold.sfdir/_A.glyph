@@ -1,0 +1,23 @@
+StartChar: A
+Encoding: 65 65 32
+Width: 745
+Flags: HW
+HStem: 0 21G<13 169.709 576.291 733> 191 103<158 582> 740 20G<285.632 460.368>
+LayerCount: 2
+Fore
+SplineSet
+158 294 m 1
+ 582 294 l 1
+ 582 191 l 1
+ 158 191 l 1
+ 158 294 l 1
+13 0 m 1
+ 293 760 l 1
+ 453 760 l 1
+ 733 0 l 1
+ 583 0 l 1
+ 373 626 l 1
+ 163 0 l 1
+ 13 0 l 1
+EndSplineSet
+EndChar

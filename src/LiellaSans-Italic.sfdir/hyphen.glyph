@@ -1,0 +1,16 @@
+StartChar: hyphen
+Encoding: 45 45 69
+Width: 466
+Flags: HW
+HStem: 316 68<64 403>
+LayerCount: 2
+Fore
+SplineSet
+64 384 m 5
+ 403 384 l 5
+ 403 316 l 5
+ 64 316 l 5
+ 64 384 l 5
+EndSplineSet
+Validated: 1
+EndChar

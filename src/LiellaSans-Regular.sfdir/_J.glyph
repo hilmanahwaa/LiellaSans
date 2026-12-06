@@ -1,0 +1,21 @@
+StartChar: J
+Encoding: 74 74 41
+Width: 585
+Flags: HW
+HStem: -10 73<185.034 369.266> 740 20G<428 508>
+VStem: 50 80<113.813 197> 428 80<122.422 760>
+LayerCount: 2
+Fore
+SplineSet
+130 197 m 1
+ 130 115 170 63 278 63 c 0
+ 388 63 428 125 428 207 c 0
+ 428 760 l 5
+ 508 760 l 5
+ 508 207 l 3
+ 508 75 439 -10 278 -10 c 0
+ 119 -10 50 65 50 197 c 1
+ 130 197 l 1
+EndSplineSet
+Validated: 1
+EndChar

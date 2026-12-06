@@ -1,0 +1,17 @@
+StartChar: grave
+Encoding: 96 96 77
+Width: 234
+Flags: HW
+HStem: 533 267
+VStem: 34 95<707.427 800>
+LayerCount: 2
+Fore
+SplineSet
+209 567 m 1
+ 168 533 l 5
+ 168 533 34 673 34 800 c 7
+ 129 800 l 0
+ 129 654 209 567 209 567 c 1
+EndSplineSet
+Validated: 1
+EndChar

@@ -1,0 +1,17 @@
+StartChar: Q
+Encoding: 81 81 48
+Width: 762
+Flags: HW
+HStem: -10 110<288.407 471.204> 660 111<291.811 467.767>
+VStem: 59 144<210.565 544.743> 558 144<210.565 544.743>
+LayerCount: 2
+Fore
+SplineSet
+713 -81 m 1
+ 637 -139 l 1
+ 439 44 l 5
+ 556 87 l 5
+ 713 -81 l 1
+EndSplineSet
+Refer: 29 79 N 1 0 0 1 0 0 2
+EndChar

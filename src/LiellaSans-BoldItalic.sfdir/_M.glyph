@@ -1,0 +1,26 @@
+StartChar: M
+Encoding: 77 77 42
+Width: 970
+Flags: HW
+HStem: 0 21G<95 235 735 875> 740 20G<95 278.231 689.769 875>
+VStem: 95 140<0 523> 735 140<0 528>
+LayerCount: 2
+Fore
+SplineSet
+240 523 m 5
+ 167 0 l 1
+ 27 0 l 1
+ 133 760 l 1
+ 308 760 l 1
+ 449 240 l 1
+ 736 760 l 1
+ 913 760 l 1
+ 807 0 l 1
+ 667 0 l 1
+ 741 528 l 5
+ 479 60 l 5
+ 369 60 l 5
+ 240 523 l 5
+EndSplineSet
+Substitution2: "cv03-1" M.cv03
+EndChar

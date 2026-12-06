@@ -1,0 +1,18 @@
+StartChar: asciicircum
+Encoding: 94 94 97
+Width: 508
+Flags: HW
+HStem: 499 233
+LayerCount: 2
+Fore
+SplineSet
+15 459 m 1
+ 205 732 l 1
+ 300 732 l 1
+ 493 459 l 1
+ 368 460 l 5
+ 253 635 l 1
+ 140 460 l 1
+ 15 459 l 1
+EndSplineSet
+EndChar

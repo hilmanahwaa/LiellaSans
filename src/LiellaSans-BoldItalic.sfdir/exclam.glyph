@@ -1,0 +1,21 @@
+StartChar: exclam
+Encoding: 33 33 86
+Width: 324
+Flags: HW
+HStem: 0 129<90 234> 740 20G<82 242>
+VStem: 82 160<577.65 760> 90 144<0 129> 102 120<239 421.35>
+LayerCount: 2
+Fore
+SplineSet
+40 129 m 1xd0
+ 184 129 l 1
+ 166 0 l 1
+ 22 0 l 1
+ 40 129 l 1xd0
+120 760 m 1xe0
+ 280 760 l 1xe0
+ 187 239 l 5
+ 67 239 l 5xc8
+ 120 760 l 1xe0
+EndSplineSet
+EndChar

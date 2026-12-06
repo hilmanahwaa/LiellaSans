@@ -1,0 +1,16 @@
+StartChar: quotesingle
+Encoding: 39 39 68
+Width: 212
+Flags: HW
+HStem: 553 247
+VStem: 69 95<691.436 800>
+LayerCount: 2
+Fore
+SplineSet
+-1 567 m 5
+ -1 567 50 654 71 800 c 4
+ 166 800 l 4
+ 150 683 38 553 38 553 c 5
+ -1 567 l 5
+EndSplineSet
+EndChar

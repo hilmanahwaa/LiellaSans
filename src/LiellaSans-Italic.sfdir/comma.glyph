@@ -1,0 +1,17 @@
+StartChar: comma
+Encoding: 44 44 66
+Width: 257
+Flags: HW
+HStem: -154 247
+VStem: 86 95<-15.5636 93>
+LayerCount: 2
+Fore
+SplineSet
+46 -140 m 5
+ 46 -140 86 -53 86 93 c 4
+ 181 93 l 7
+ 181 -24 87 -154 87 -154 c 5
+ 46 -140 l 5
+EndSplineSet
+Validated: 1
+EndChar
