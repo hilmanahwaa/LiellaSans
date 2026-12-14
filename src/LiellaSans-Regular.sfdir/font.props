@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1795168936
-ModificationTime: 1797256201
+ModificationTime: 1797271851
 PfmFamily: 33
 TTFWeight: 400
 TTFWidth: 5
@@ -73,7 +73,7 @@ NameList: AGL For New Fonts
 DisplaySize: -72
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 168 21 8
+WinInfo: 65373 21 8
 BeginPrivate: 0
 EndPrivate
 Grid

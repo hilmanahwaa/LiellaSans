@@ -1,9 +1,9 @@
 StartChar: ugrave
-Encoding: 249 249 175
+Encoding: 249 249 174
 Width: 623
 Flags: H
 LayerCount: 2
 Fore
-Refer: 99 768 N 1 0 0 1 625.5 69 2
+Refer: 99 768 N 1 0 0 1 584 75 2
 Refer: 17 117 N 1 0 0 1 0 0 3
 EndChar

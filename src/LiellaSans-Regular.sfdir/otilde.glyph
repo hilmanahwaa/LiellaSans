@@ -1,9 +1,9 @@
 StartChar: otilde
-Encoding: 245 245 173
+Encoding: 245 245 172
 Width: 599
 Flags: H
 LayerCount: 2
 Fore
-Refer: 102 771 N 1 0 0 1 556.5 45.1367 2
+Refer: 102 771 N 1 0 0 1 556.5 25.1367 2
 Refer: 1 111 N 1 0 0 1 0 0 3
 EndChar
