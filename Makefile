@@ -11,10 +11,11 @@ unifontobj : LiellaSans-Regular.ufo    LiellaSans-Italic.ufo    LiellaSans-Bold.
 
 svg        : LiellaSans-Regular.svg    LiellaSans-Italic.svg    LiellaSans-Bold.svg    LiellaSans-BoldItalic.svg
 
-sfdir      : LiellaSans-Regular.sfdir  LiellaSans-Italic.sfdir  LiellaSans-Bold.sfdir  LiellaSans-BoldItalic.sfdir
-
-%.ttf %.woff %.woff2 %.ufo %.svg: src/%.sfdir dist/
+%.ttf %.woff %.woff2 %.svg: src/%.sfdir dist/
 	fontforge -lang=ff -c 'Open($$1); SelectWorthOutputting(); UnlinkReference(); Scale(95, 95, 0, 0); AddExtrema(); RemoveOverlap(); SelectAll(); AutoHint(); AutoInstr(); RoundToInt(); Generate($$2)' $< dist/$@
+	
+%.ufo: src/%.sfdir dist/
+	fontforge -lang=ff -c 'Open($$1); SelectWorthOutputting(); UnlinkReference(); Scale(95, 95, 0, 0); RoundToInt(); Generate($$2)' $< dist/$@
 
 all: truetype webfonts unifontobj
 
