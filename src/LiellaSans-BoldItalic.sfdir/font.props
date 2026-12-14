@@ -1,6 +1,6 @@
 SplineFontDB: 3.2
 FontName: LiellaSans-BoldOblique
-FullName: LiellaSans
+FullName: LiellaSans Bold Oblique
 FamilyName: LiellaSans
 Weight: Bold
 Copyright: Copyright (c) 2026, Hilman Ahwas A.
@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1795168936
-ModificationTime: 1796901415
+ModificationTime: 1797229077
 PfmFamily: 33
 TTFWeight: 700
 TTFWidth: 5
@@ -47,6 +47,7 @@ OS2Vendor: 'kHil'
 Lookup: 1 0 0 "cv01" { "cv01-1"  } ['cv01' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 Lookup: 1 0 0 "cv02" { "cv02-1"  } ['cv02' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 Lookup: 1 0 0 "cv03" { "cv03-1"  } ['cv03' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
+Lookup: 1 0 0 "cv04" { "cv04-1"  } ['cv04' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 Lookup: 258 0 0 "kerning" { "kerning-1" [150,0,6] } ['kern' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 MarkAttachClasses: 1
 DEI: 91125
@@ -72,7 +73,7 @@ NameList: AGL For New Fonts
 DisplaySize: -72
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 0 26 10
+WinInfo: 105 21 8
 BeginPrivate: 0
 EndPrivate
 Grid

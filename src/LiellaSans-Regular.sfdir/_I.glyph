@@ -1,7 +1,7 @@
 StartChar: I
 Encoding: 73 73 28
 Width: 355
-Flags: HW
+Flags: W
 VStem: 59 236
 LayerCount: 2
 Fore
@@ -23,4 +23,5 @@ SplineSet
  139 760 l 1
 EndSplineSet
 Validated: 5
+Substitution2: "cv04-1" I.cv04
 EndChar
