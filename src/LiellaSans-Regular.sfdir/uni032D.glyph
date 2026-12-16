@@ -1,0 +1,18 @@
+StartChar: uni032D
+Encoding: 813 813 551
+Width: 0
+VWidth: -4600
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+-420 -245 m 1
+ -275 -52 l 1
+ -241 -52 l 1
+ -94 -245 l 5
+ -168 -244 l 5
+ -258 -113 l 1
+ -346 -244 l 1
+ -420 -245 l 1
+EndSplineSet
+EndChar

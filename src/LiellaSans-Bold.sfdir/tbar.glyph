@@ -1,0 +1,15 @@
+StartChar: tbar
+Encoding: 359 359 595
+Width: 459
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+25 340 m 0
+ 404 340 l 0
+ 404 410 l 0
+ 25 410 l 0
+ 25 340 l 0
+EndSplineSet
+Refer: 16 116 N 1 0 0 1 0 0 2
+EndChar

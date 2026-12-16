@@ -1,0 +1,15 @@
+StartChar: Eng
+Encoding: 330 330 608
+Width: 722
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+526 45 m 0
+ 568 45 l 0
+ 681 -140 l 0
+ 639 -140 l 0
+ 526 45 l 0
+EndSplineSet
+Refer: 33 78 N 1 0 0 1 0 0 2
+EndChar

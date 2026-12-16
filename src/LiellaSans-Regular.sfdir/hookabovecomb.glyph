@@ -1,0 +1,16 @@
+StartChar: hookabovecomb
+Encoding: 777 777 268
+Width: 0
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+-292 565 m 0
+ -294 607 -260 643 -218 674 c 0
+ -173 708 -139 741 -136 785 c 0
+ -82 785 l 0
+ -80 728 -119 684 -169 648 c 0
+ -218 612 -246 589 -243 565 c 0
+ -292 565 l 0
+EndSplineSet
+EndChar

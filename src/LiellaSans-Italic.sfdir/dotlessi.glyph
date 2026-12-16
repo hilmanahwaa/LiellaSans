@@ -1,0 +1,14 @@
+StartChar: dotlessi
+Encoding: 305 305 598
+Width: 263
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+41 0 m 0
+ 211.683040388 0 l 0
+ 211.683040388 558 l 0
+ 41 558 l 0
+ 41 0 l 0
+EndSplineSet
+EndChar

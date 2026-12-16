@@ -1,0 +1,15 @@
+StartChar: kgreenlandic
+Encoding: 312 312 600
+Width: 627
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+473 245 m 0
+ 528 245 l 0
+ 638 95 l 0
+ 583 95 l 0
+ 473 245 l 0
+EndSplineSet
+Refer: 15 107 N 1 0 0 1 0 0 2
+EndChar

@@ -1,0 +1,15 @@
+StartChar: eth
+Encoding: 240 240 589
+Width: 609
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+11 360 m 0
+ 569 360 l 0
+ 569 408 l 0
+ 11 408 l 0
+ 11 360 l 0
+EndSplineSet
+Refer: 4 100 N 1 0 0 1 0 0 2
+EndChar

@@ -1,0 +1,15 @@
+StartChar: Dcroat
+Encoding: 272 272 549
+Width: 733
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+90 370 m 0
+ 679 370 l 0
+ 679 418 l 0
+ 90 418 l 0
+ 90 370 l 0
+EndSplineSet
+Refer: 30 68 N 1 0 0 1 0 0 2
+EndChar

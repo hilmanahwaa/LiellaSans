@@ -1,0 +1,14 @@
+StartChar: uni0331
+Encoding: 817 817 548
+Width: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+-414.080078125 -72 m 1
+ -154.080078125 -72 l 1
+ -162.33984375 -131 l 1
+ -422.33984375 -131 l 1
+ -414.080078125 -72 l 1
+EndSplineSet
+EndChar

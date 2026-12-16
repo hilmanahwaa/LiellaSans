@@ -1,0 +1,15 @@
+StartChar: thorn
+Encoding: 254 254 607
+Width: 595
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+67 300 m 0
+ 547 300 l 0
+ 547 348 l 0
+ 67 348 l 0
+ 67 300 l 0
+EndSplineSet
+Refer: 12 112 N 1 0 0 1 0 0 2
+EndChar

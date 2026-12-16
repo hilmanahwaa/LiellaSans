@@ -1,0 +1,15 @@
+StartChar: oslash
+Encoding: 248 248 601
+Width: 599
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+90 -35 m 0
+ 138 -35 l 0
+ 510 593 l 0
+ 462 593 l 0
+ 90 -35 l 0
+EndSplineSet
+Refer: 1 111 N 1 0 0 1 0 0 2
+EndChar

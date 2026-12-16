@@ -1,0 +1,13 @@
+StartChar: Ldot
+Encoding: 319 319 601
+Width: 569
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+563 320 m 0
+ 621 320 621 378 563 378 c 0
+ 505 378 505 320 563 320 c 0
+EndSplineSet
+Refer: 36 76 N 1 0 0 1 0 0 2
+EndChar
