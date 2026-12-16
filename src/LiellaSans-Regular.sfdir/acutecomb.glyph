@@ -1,14 +1,16 @@
 StartChar: acutecomb
 Encoding: 769 769 100
-Width: 0
+Width: -42
+VWidth: 959
 Flags: HW
 LayerCount: 2
 Fore
 SplineSet
--466 587 m 1
- -425 553 l 1
- -425 553 -281 673 -241 780 c 4
- -336 780 l 4
- -376 684 -466 587 -466 587 c 1
+-452 597 m 5
+ -452 597 -373 682 -338 766 c 0
+ -254 766 l 0
+ -289 672 -416 567 -416 567 c 1
+ -452 597 l 5
 EndSplineSet
+Validated: 1
 EndChar

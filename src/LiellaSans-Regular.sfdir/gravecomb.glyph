@@ -1,14 +1,16 @@
 StartChar: gravecomb
 Encoding: 768 768 99
-Width: 0
+Width: -42
+VWidth: 959
 Flags: HW
 LayerCount: 2
 Fore
 SplineSet
--241 587 m 1
- -282 553 l 1
- -282 553 -426 673 -466 780 c 4
- -371 780 l 4
- -331 684 -241 587 -241 587 c 1
+-254 597 m 1
+ -291 567 l 1
+ -291 567 -417 672 -452 766 c 4
+ -369 766 l 4
+ -334 682 -254 597 -254 597 c 1
 EndSplineSet
+Validated: 1
 EndChar

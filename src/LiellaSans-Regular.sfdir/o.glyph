@@ -1,7 +1,7 @@
 StartChar: o
 Encoding: 111 111 1
 Width: 599
-Flags: W
+Flags: HW
 HStem: -10 73<212.111 382.968> 494 74<214.572 385.428>
 VStem: 50 80<160.366 401.592> 470 80<162.73 401.592>
 LayerCount: 2

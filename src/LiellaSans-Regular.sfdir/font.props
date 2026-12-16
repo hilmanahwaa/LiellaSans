@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1795168936
-ModificationTime: 1797271851
+ModificationTime: 1797434714
 PfmFamily: 33
 TTFWeight: 400
 TTFWidth: 5
@@ -42,6 +42,8 @@ HheadAscent: -80
 HheadAOffset: 1
 HheadDescent: -60
 HheadDOffset: 1
+OS2CapHeight: 760
+OS2XHeight: 558
 OS2FamilyClass: 2053
 OS2Vendor: 'kHil'
 Lookup: 1 0 0 "cv01" { "cv01-1"  } ['cv01' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
@@ -73,7 +75,7 @@ NameList: AGL For New Fonts
 DisplaySize: -72
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 65373 21 8
+WinInfo: 0 26 10
 BeginPrivate: 0
 EndPrivate
 Grid

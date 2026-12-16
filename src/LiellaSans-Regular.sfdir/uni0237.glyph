@@ -1,0 +1,20 @@
+StartChar: uni0237
+Encoding: 567 567 173
+Width: 267
+Flags: W
+HStem: -196 68<0 74.2563> 538 20G<99 179>
+VStem: 99 80<-105.872 558>
+LayerCount: 2
+Fore
+SplineSet
+179 558 m 1
+ 179 -31 l 2
+ 179 -149 128 -196 39 -196 c 3
+ 0 -196 l 1
+ 0 -128 l 0
+ 68 -128 99 -107 99 -36 c 3
+ 99 558 l 1
+ 179 558 l 1
+EndSplineSet
+Validated: 1
+EndChar

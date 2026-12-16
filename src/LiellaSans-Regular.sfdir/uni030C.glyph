@@ -1,9 +1,19 @@
 StartChar: uni030C
 Encoding: 780 780 109
-Width: -26
-VWidth: 505
+Width: -54
+VWidth: 523
 Flags: HW
 LayerCount: 2
 Fore
-Refer: 119 711 N 0.9 0 0 0.9 -494 -80 2
+SplineSet
+-129 727 m 1
+ -237 594 l 1
+ -288 594 l 1
+ -395 726 l 1
+ -323 726 l 1
+ -262 645 l 1
+ -202 727 l 1
+ -129 727 l 1
+EndSplineSet
+Validated: 1
 EndChar

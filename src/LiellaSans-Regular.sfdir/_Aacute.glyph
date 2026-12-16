@@ -1,9 +1,9 @@
 StartChar: Aacute
-Encoding: 193 193 128
+Encoding: 193 193 120
 Width: 685
 Flags: H
 LayerCount: 2
 Fore
-Refer: 100 769 N 1 0 0 1 768 278 2
+Refer: 100 769 N 1 0 0 1 759 264 2
 Refer: 32 65 N 1 0 0 1 0 0 3
 EndChar
